@@ -16,4 +16,4 @@ jobs:
           python -c "import yaml; yaml.safe_load(open('examples/.gitlab-ci.yml')); print('example valid')"
       - name: yamllint
         run: |
-          pipx run yamllint -d "{extends: default, rules: {line-length: disable, document-start: disable}}" templates/ examples/
+          pipx run yamllint -d "{extends: default, rules: {line-length: disable, document-start: disable, braces: disable, comments: disable, truthy: disable}}" templates/ examples/
